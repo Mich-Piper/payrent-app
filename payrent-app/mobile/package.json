@@ -1,0 +1,31 @@
+{
+  "name": "payrent-mobile",
+  "version": "1.0.0",
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "build:preview": "eas build --profile preview",
+    "build:prod": "eas build --profile production"
+  },
+  "dependencies": {
+    "expo": "~51.0.0",
+    "expo-router": "~3.5.0",
+    "expo-secure-store": "~13.0.0",
+    "expo-notifications": "~0.28.0",
+    "expo-image-picker": "~15.0.0",
+    "react": "18.2.0",
+    "react-native": "0.74.0",
+    "@react-navigation/native": "^6.1.17",
+    "zustand": "^4.5.2",
+    "@tanstack/react-query": "^5.37.0",
+    "axios": "^1.6.8",
+    "react-native-paystack-webview": "^4.2.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/react": "~18.2.79",
+    "@types/react-native": "^0.73.0"
+  }
+}
